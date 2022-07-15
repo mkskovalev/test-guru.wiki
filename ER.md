@@ -1,1 +1,1 @@
-![](https://github.com/mkskovalev/test-guru/blob/main/Untitled%20Diagram.jpg)
+![](https://github.com/mkskovalev/test-guru/blob/main/ER.jpg)
